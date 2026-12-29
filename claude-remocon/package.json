@@ -1,0 +1,25 @@
+{
+  "name": "claude-remocon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "휴대폰에서 조종하는 Claude 작업 리모컨. 월간 API 크레딧으로 Agent SDK를 실행합니다.",
+  "type": "module",
+  "bin": {
+    "claude-remocon": "bin/remocon.mjs"
+  },
+  "scripts": {
+    "start": "node bin/remocon.mjs",
+    "demo": "node bin/remocon.mjs --demo",
+    "doctor": "node bin/remocon.mjs doctor",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.358",
+    "@anthropic-ai/sdk": "1.25.0",
+    "qrcode": "1.5.4",
+    "ws": "8.23.4"
+  }
+}
